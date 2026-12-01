@@ -1,0 +1,20 @@
+{
+  "capacity_notices": [
+    {"ref": "CN-120", "sailing": "S-120", "rev": 1, "status": "confirmed", "seats": 5},
+    {"ref": "CN-130", "sailing": "S-130", "rev": 1, "status": "confirmed", "seats": 6},
+    {"ref": "CN-220", "sailing": "S-220", "rev": 1, "status": "confirmed", "seats": 2},
+    {"ref": "CN-230", "sailing": "S-230", "rev": 1, "status": "confirmed", "seats": 4}
+  ],
+  "sailing_options": [
+    {"leg_position": 1, "sailing": "S-120", "depart_at": 150, "cutoff_at": 95},
+    {"leg_position": 1, "sailing": "S-130", "depart_at": 170, "cutoff_at": 140},
+    {"leg_position": 2, "sailing": "S-220", "depart_at": 260, "cutoff_at": 230},
+    {"leg_position": 2, "sailing": "S-230", "depart_at": 290, "cutoff_at": 260}
+  ],
+  "suspended": [
+    {"sailing": "S-100", "notice_ref": "SUS-1"},
+    {"sailing": "S-200", "notice_ref": "SUS-2"}
+  ],
+  "party_size": 3,
+  "gate_minute": 104
+}

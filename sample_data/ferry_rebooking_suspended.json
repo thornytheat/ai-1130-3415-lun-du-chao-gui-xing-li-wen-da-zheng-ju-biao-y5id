@@ -1,0 +1,41 @@
+{
+  "booking": [
+    {
+      "position": 1,
+      "leg": "H2",
+      "sailing": "S-100",
+      "depart_at": 120,
+      "arrive_at": 200
+    },
+    {
+      "position": 2,
+      "leg": "H7",
+      "sailing": "S-200",
+      "depart_at": 240,
+      "arrive_at": 320
+    }
+  ],
+  "sailing_options": [
+    {"leg_position": 1, "sailing": "S-110", "depart_at": 130, "cutoff_at": 105},
+    {"leg_position": 1, "sailing": "S-120", "depart_at": 150, "cutoff_at": 95},
+    {"leg_position": 1, "sailing": "S-130", "depart_at": 170, "cutoff_at": 140},
+    {"leg_position": 2, "sailing": "S-210", "depart_at": 190, "cutoff_at": 160},
+    {"leg_position": 2, "sailing": "S-220", "depart_at": 260, "cutoff_at": 230},
+    {"leg_position": 2, "sailing": "S-230", "depart_at": 290, "cutoff_at": 260}
+  ],
+  "suspended": [
+    {"sailing": "S-100", "notice_ref": "SUS-1"},
+    {"sailing": "S-200", "notice_ref": "SUS-2"}
+  ],
+  "capacity_notices": [
+    {"ref": "CN-110", "sailing": "S-110", "rev": 1, "status": "pending"},
+    {"ref": "CN-120", "sailing": "S-120", "rev": 1, "status": "confirmed", "seats": 5},
+    {"ref": "CN-130", "sailing": "S-130", "rev": 1, "status": "confirmed", "seats": 6},
+    {"ref": "CN-210", "sailing": "S-210", "rev": 1, "status": "confirmed", "seats": 5},
+    {"ref": "CN-220", "sailing": "S-220", "rev": 1, "status": "confirmed", "seats": 2},
+    {"ref": "CN-230", "sailing": "S-230", "rev": 1, "status": "confirmed", "seats": 4}
+  ],
+  "party_size": 3,
+  "now_minute": 100,
+  "desk": "north-pier"
+}
