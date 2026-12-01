@@ -1,0 +1,50 @@
+{
+  "turns": [
+    {
+      "route": [
+        "H2",
+        "H7"
+      ],
+      "long_cm": 132,
+      "volume": 6,
+      "day": 20
+    }
+  ],
+  "deck_book": [
+    {
+      "ref": "BR-4",
+      "leg": "H2",
+      "vehicle": "passenger",
+      "valid_from": 10,
+      "to": 25,
+      "max_cm": 130,
+      "units": 8,
+      "rev": 2,
+      "quote": "H2 passenger deck accepts up to 130 cm with eight volume units."
+    },
+    {
+      "ref": "BR-5",
+      "leg": "H7",
+      "vehicle": "passenger",
+      "valid_from": 17,
+      "to": 25,
+      "max_cm": 125,
+      "units": 6,
+      "rev": 3,
+      "quote": "H7 accepts items up to 125 cm or six volume units, subject to both checks."
+    },
+    {
+      "ref": "BR-X",
+      "leg": "H7",
+      "vehicle": "freight",
+      "valid_from": 17,
+      "to": 30,
+      "max_cm": 190,
+      "units": 12,
+      "rev": 4,
+      "quote": "Freight deck only."
+    }
+  ],
+  "vehicle": "passenger",
+  "desk": "north-pier"
+}

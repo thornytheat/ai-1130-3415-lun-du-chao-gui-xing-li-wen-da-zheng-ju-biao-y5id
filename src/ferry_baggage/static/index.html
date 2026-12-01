@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>轮渡行李证据矩阵</title><link rel="stylesheet" href="/static/theme.css"><script defer src="/static/workbench.js"></script></head>
+<body><div class="wrap">
+<header><div><p class="department">客运柜台 / 换乘核验</p><h1>轮渡行李证据矩阵</h1></div><nav aria-label="复核工具"><a href="/docs">接口</a></nav></header>
+<div class="controls"><label for="scenario">业务单据</label><select id="scenario"><option value="regular">正常业务</option><option value="exception">边界业务</option></select><button type="button" id="run">运行核验</button><a id="source" href="/api/scenarios/regular">查看输入</a></div>
+<section class="verdict" aria-label="业务结果"><h2 id="decision" role="status">待核验</h2><div class="kpis"><article><span>问询柜台</span><strong id="metric0">—</strong></article><article><span>核验航段</span><strong id="metric1">—</strong></article><article><span>待处理航段</span><strong id="metric2">—</strong></article></div></section>
+<main class="matrix"><section class="panel"><h2>逐段核验</h2><p id="context"></p><div class="scroll"><table><thead><tr><th>登船序</th><th>航段</th><th>最长边</th><th>舱容上限</th><th>裁决</th><th>条款</th></tr></thead><tbody id="inspection"></tbody></table></div></section><section class="panel"><h2>条款原文</h2><ol id="evidence"></ol></section></main>
+<footer id="status" aria-live="polite">准备读取业务单据</footer>
+</div></body></html>
